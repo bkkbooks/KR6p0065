@@ -1,0 +1,1856 @@
+canonical_identifier: bkk:krp/KR6p0065/v1
+canonical_location: https://kanripo.org/bkk/KR6p0065/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 淨土資糧全集
+  identifiers:
+    alt_id:
+    - X61n1162
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X61/X61n1162.xml
+    old_id: X61n1162
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: 嘉興乙-CB
+  label: 嘉興乙-CB
+  source_xml_id: wit1
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6p0065_000.yaml, hash: 'sha256:9a7d9fa7d8b5e241aa42a19ea82760abc0572a55c3aefe110823ba186b236f03'}
+  - {seq: 1, filename: KR6p0065_001.yaml, hash: 'sha256:3a93cbf7b484794fdbb14d676e81c764fbbc5fde0c2e50ef14b05d352e23d2ec'}
+  - {seq: 2, filename: KR6p0065_002.yaml, hash: 'sha256:f77f438ff53b004e9c19fe097e7c94cee7290c8a975ad65728a8f80399065cf3'}
+  - {seq: 3, filename: KR6p0065_003.yaml, hash: 'sha256:1e13f0ba7e10ec63f4c142eb017ff549c63d2e6667abb1d5cdc5f5a8872855fa'}
+  - {seq: 4, filename: KR6p0065_004.yaml, hash: 'sha256:c67974e38a07da822efbe7b8614547fb600aa30149501905c255264561da2ab0'}
+  - {seq: 5, filename: KR6p0065_005.yaml, hash: 'sha256:a297c1dc7eff2aff299b60a06be8275085157a2a3761707c1b88332fa017b64f'}
+  - {seq: 6, filename: KR6p0065_006.yaml, hash: 'sha256:dff3f83fb8394d20ab9236251f5766bd7bba15a90c9139d8456defb3b65787c9'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6p0065_000.markers.yaml, hash: 'sha256:ccd19a852337b223c6950ca46e30ec9f3496fc661374fb41aa9f2b5d8c0266ca'}
+  - {seq: 1, role: markers, filename: assets/KR6p0065_001.markers.yaml, hash: 'sha256:9e0ff5d1e099edd50c9f540967bb96bbe14be1f7032df16c667d5789369c75ff'}
+  - {seq: 2, role: markers, filename: assets/KR6p0065_002.markers.yaml, hash: 'sha256:b8e847ee21c5fd90d39280ee9faa061f07d6013f1d92fe26b60dea9ea5fa2c87'}
+  - {seq: 3, role: markers, filename: assets/KR6p0065_003.markers.yaml, hash: 'sha256:12c50b33fe99548ff42fe27c12607d239e7c41e5c7960953a0fb1effee3c2ba3'}
+  - {seq: 4, role: markers, filename: assets/KR6p0065_004.markers.yaml, hash: 'sha256:d85a7328b166130e46d9a9b3a706c058d5327da8ded3798f351095a531acccfa'}
+  - {seq: 5, role: markers, filename: assets/KR6p0065_005.markers.yaml, hash: 'sha256:072d26b9b235028903553971266c60e580c9518edb9cedaeea3e97e449e95f7e'}
+  - {seq: 6, role: markers, filename: assets/KR6p0065_006.markers.yaml, hash: 'sha256:53e8d24709dcb2e436d658725f7b6f0e25ac3b8076e293a88726ce7525fd1fc6'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6p0065_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 前集
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6p0065_X_000-mulu-2
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 1162-A （西方淨土圖）
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6p0065_X_000-mulu-3
+    span:
+    - front
+    - 49
+    - 49
+  label: No. 1162-B 附中峯大師懷淨土詩
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6p0065_X_000-mulu-4
+    span:
+    - front
+    - 264
+    - 264
+  label: No. 1162-C 附西齋禪師懷淨土詩
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6p0065_X_000-mulu-5
+    span:
+    - front
+    - 833
+    - 833
+  label: No. 1162-D 淨土資糧全集序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6p0065_X_000-mulu-6
+    span:
+    - front
+    - 1209
+    - 1209
+  label: No. 1162-E 淨土資糧全集序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6p0065_X_000-mulu-7
+    span:
+    - front
+    - 1743
+    - 1743
+  label: No. 1162-F 淨土資糧全集自敘
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6p0065_X_000-mulu-8
+    span:
+    - front
+    - 2853
+    - 2853
+  label: No. 1162-G 募刻淨土資糧全集疏
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6p0065_X_000-mulu-9
+    span:
+    - front
+    - 3553
+    - 3553
+  label: 淨土資糧全集目錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6p0065_X_000-mulu-10
+    span:
+    - front
+    - 4168
+    - 4168
+  label: No. 1162-H 纂輯資糧全集大意
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 15425
+  label: 淨土資糧全集卷之一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-1
+    span:
+    - body
+    - 25
+    - 25
+  label: 淨土往生章
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-2
+    span:
+    - body
+    - 165
+    - 165
+  label: 三聖因地篇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-3
+    span:
+    - body
+    - 170
+    - 170
+  label: 阿彌陀佛因地
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-4
+    span:
+    - body
+    - 1742
+    - 1742
+  label: 觀世音菩薩大勢至菩薩因地
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-5
+    span:
+    - body
+    - 2507
+    - 2507
+  label: 願偈攝生篇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-6
+    span:
+    - body
+    - 2512
+    - 2512
+  label: 攝生七願
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-7
+    span:
+    - body
+    - 2993
+    - 2993
+  label: 願後說偈
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-8
+    span:
+    - body
+    - 4643
+    - 4643
+  label: 諸聖同歸篇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-9
+    span:
+    - body
+    - 4654
+    - 4654
+  label: 擇生極樂
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-10
+    span:
+    - body
+    - 4770
+    - 4770
+  label: 往生無數
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-11
+    span:
+    - body
+    - 5050
+    - 5050
+  label: 面見彌陀
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-12
+    span:
+    - body
+    - 5113
+    - 5113
+  label: 十願求生
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-13
+    span:
+    - body
+    - 5304
+    - 5304
+  label: 偈論淨土
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-14
+    span:
+    - body
+    - 5346
+    - 5346
+  label: 請佛形儀
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-15
+    span:
+    - body
+    - 5432
+    - 5432
+  label: 造論起信
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-16
+    span:
+    - body
+    - 5488
+    - 5488
+  label: 龍樹記生
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-17
+    span:
+    - body
+    - 5575
+    - 5575
+  label: 集善往生
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-18
+    span:
+    - body
+    - 5646
+    - 5646
+  label: 得忍往生
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-19
+    span:
+    - body
+    - 5892
+    - 5892
+  label: 第二大願
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-20
+    span:
+    - body
+    - 5922
+    - 5922
+  label: 念佛滅罪
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-21
+    span:
+    - body
+    - 6018
+    - 6018
+  label: 勝會書名
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-22
+    span:
+    - body
+    - 6171
+    - 6171
+  label: 略舉尊宿
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-23
+    span:
+    - body
+    - 6708
+    - 6708
+  label: 總論
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-24
+    span:
+    - body
+    - 6914
+    - 6914
+  label: 三九往生篇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-25
+    span:
+    - body
+    - 6919
+    - 6919
+  label: 三輩往生
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-26
+    span:
+    - body
+    - 7336
+    - 7336
+  label: 九品往生
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-27
+    span:
+    - body
+    - 8162
+    - 8162
+  label: 往生勝相篇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-28
+    span:
+    - body
+    - 8264
+    - 8264
+  label: 標名金地
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-29
+    span:
+    - body
+    - 8519
+    - 8519
+  label: 投種蓮胎
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-30
+    span:
+    - body
+    - 8984
+    - 8984
+  label: 三聖接引
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-31
+    span:
+    - body
+    - 9379
+    - 9379
+  label: 金臺迎往
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-32
+    span:
+    - body
+    - 9710
+    - 9710
+  label: 天樂迎空
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-33
+    span:
+    - body
+    - 9932
+    - 9932
+  label: 旛盖布列
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-34
+    span:
+    - body
+    - 10166
+    - 10166
+  label: 光明照耀
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-35
+    span:
+    - body
+    - 10431
+    - 10431
+  label: 異香旋繞
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-36
+    span:
+    - body
+    - 10688
+    - 10688
+  label: 化鳥呈祥
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-37
+    span:
+    - body
+    - 10808
+    - 10808
+  label: 妙華顯瑞
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-38
+    span:
+    - body
+    - 11064
+    - 11064
+  label: 往生勝果篇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-39
+    span:
+    - body
+    - 11153
+    - 11153
+  label: 淨土十易
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-40
+    span:
+    - body
+    - 11448
+    - 11448
+  label: 生淨土三十種益
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0065_X_001-mulu-41
+    span:
+    - body
+    - 13547
+    - 13547
+  label: 生淨土二十四種樂事
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6p0065_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 15649
+  label: 淨土資糧全集卷之二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6p0065_X_002-mulu-1
+    span:
+    - body
+    - 25
+    - 25
+  label: 淨土起信章
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6p0065_X_002-mulu-2
+    span:
+    - body
+    - 30
+    - 30
+  label: 大阿彌陀經疑城胎生分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6p0065_X_002-mulu-3
+    span:
+    - body
+    - 1773
+    - 1773
+  label: 淨土指歸論十種信心
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6p0065_X_002-mulu-4
+    span:
+    - body
+    - 2052
+    - 2052
+  label: 龍舒淨土起信文
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6p0065_X_002-mulu-5
+    span:
+    - body
+    - 7521
+    - 7521
+  label: 永明壽禪師戒人勿輕淨土文
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6p0065_X_002-mulu-6
+    span:
+    - body
+    - 7882
+    - 7882
+  label: 丞相鄭清之勸修淨土文
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6p0065_X_002-mulu-7
+    span:
+    - body
+    - 9281
+    - 9281
+  label: 蓮池禪師淨土疑辯
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6p0065_X_002-mulu-8
+    span:
+    - body
+    - 10641
+    - 10641
+  label: 附因果篇
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6p0065_X_002-mulu-9
+    span:
+    - body
+    - 10669
+    - 10669
+  label: 總論因果
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6p0065_X_002-mulu-10
+    span:
+    - body
+    - 13514
+    - 13514
+  label: 論十業善報
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6p0065_X_002-mulu-11
+    span:
+    - body
+    - 13691
+    - 13691
+  label: 論十業惡報
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6p0065_X_003-juan-start
+    span:
+    - body
+    - 0
+    - 7116
+  label: 淨土資糧全集卷之三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6p0065_X_003-mulu-1
+    span:
+    - body
+    - 25
+    - 25
+  label: 淨土誓願章
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6p0065_X_003-mulu-2
+    span:
+    - body
+    - 30
+    - 30
+  label: 論修淨業人宜發願
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6p0065_X_003-mulu-3
+    span:
+    - body
+    - 3655
+    - 3655
+  label: 西方願文
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6p0065_X_003-mulu-4
+    span:
+    - body
+    - 6081
+    - 6081
+  label: 論發願人宜發誓
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6p0065_X_003-mulu-5
+    span:
+    - body
+    - 6571
+    - 6571
+  label: 西方誓文
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-juan-start
+    span:
+    - body
+    - 0
+    - 26367
+  label: 淨土資糧全集卷之四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-1
+    span:
+    - body
+    - 25
+    - 25
+  label: 淨土齋戒章
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-2
+    span:
+    - body
+    - 30
+    - 30
+  label: 總論齋戒
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-3
+    span:
+    - body
+    - 474
+    - 474
+  label: 持齋篇
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-4
+    span:
+    - body
+    - 477
+    - 477
+  label: 總論持齋
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-5
+    span:
+    - body
+    - 1065
+    - 1065
+  label: 持齋之圖
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-6
+    span:
+    - body
+    - 1661
+    - 1661
+  label: 論不食肉
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-7
+    span:
+    - body
+    - 3260
+    - 3260
+  label: 論不飲酒
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-8
+    span:
+    - body
+    - 4503
+    - 4503
+  label: 論不婬慾
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-9
+    span:
+    - body
+    - 5375
+    - 5375
+  label: 論不食五辛
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-10
+    span:
+    - body
+    - 5929
+    - 5929
+  label: 附短齋圖說
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-11
+    span:
+    - body
+    - 7008
+    - 7008
+  label: 持戒篇
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-12
+    span:
+    - body
+    - 7011
+    - 7011
+  label: 總論持戒
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-13
+    span:
+    - body
+    - 8780
+    - 8780
+  label: 身三業
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-14
+    span:
+    - body
+    - 8987
+    - 8987
+  label: 論不殺生
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-15
+    span:
+    - body
+    - 8991
+    - 8991
+  label: 論不殺生
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-16
+    span:
+    - body
+    - 11946
+    - 11946
+  label: 迴向文
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-17
+    span:
+    - body
+    - 12452
+    - 12452
+  label: 附放生
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-18
+    span:
+    - body
+    - 15162
+    - 15162
+  label: 放生祝願
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-19
+    span:
+    - body
+    - 15323
+    - 15323
+  label: 放生呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-20
+    span:
+    - body
+    - 15520
+    - 15520
+  label: 論不偷盜
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-21
+    span:
+    - body
+    - 15524
+    - 15524
+  label: 論不偷盜
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-22
+    span:
+    - body
+    - 16364
+    - 16364
+  label: 迴向文
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-23
+    span:
+    - body
+    - 16699
+    - 16699
+  label: 附弭盜篇
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-24
+    span:
+    - body
+    - 17476
+    - 17476
+  label: 論不邪婬
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-25
+    span:
+    - body
+    - 17480
+    - 17480
+  label: 論不邪婬
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-26
+    span:
+    - body
+    - 18760
+    - 18760
+  label: 迴向文
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-27
+    span:
+    - body
+    - 18994
+    - 18994
+  label: 口四業圖
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-28
+    span:
+    - body
+    - 19122
+    - 19122
+  label: 論不妄言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-29
+    span:
+    - body
+    - 19126
+    - 19126
+  label: 論不妄言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-30
+    span:
+    - body
+    - 20042
+    - 20042
+  label: 迴向文
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-31
+    span:
+    - body
+    - 20625
+    - 20625
+  label: 論不綺語
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-32
+    span:
+    - body
+    - 20754
+    - 20754
+  label: 論不兩舌
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-33
+    span:
+    - body
+    - 21213
+    - 21213
+  label: 論不惡口
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-34
+    span:
+    - body
+    - 21433
+    - 21433
+  label: 意三業
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-35
+    span:
+    - body
+    - 21868
+    - 21868
+  label: 論不貪欲
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-36
+    span:
+    - body
+    - 21872
+    - 21872
+  label: 論不貪欲
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-37
+    span:
+    - body
+    - 22499
+    - 22499
+  label: 迴向文
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-38
+    span:
+    - body
+    - 22966
+    - 22966
+  label: 論不嗔恨
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-39
+    span:
+    - body
+    - 22970
+    - 22970
+  label: 論不嗔恨
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-40
+    span:
+    - body
+    - 23901
+    - 23901
+  label: 迴向文
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-41
+    span:
+    - body
+    - 24185
+    - 24185
+  label: 論不邪見
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-42
+    span:
+    - body
+    - 24189
+    - 24189
+  label: 論不邪見
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-43
+    span:
+    - body
+    - 24806
+    - 24806
+  label: 迴向文
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-44
+    span:
+    - body
+    - 25195
+    - 25195
+  label: 意三業二偈
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-45
+    span:
+    - body
+    - 25200
+    - 25200
+  label: 二偈
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-46
+    span:
+    - body
+    - 25472
+    - 25472
+  label: 附破戒人能改勿拒論
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6p0065_X_004-mulu-47
+    span:
+    - body
+    - 25858
+    - 25858
+  label: 十業自考圖
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6p0065_X_005-juan-start
+    span:
+    - body
+    - 0
+    - 24228
+  label: 淨土資糧全集卷之五
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6p0065_X_005-mulu-1
+    span:
+    - body
+    - 25
+    - 25
+  label: 淨土日課章
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6p0065_X_005-mulu-2
+    span:
+    - body
+    - 30
+    - 30
+  label: 六時對越篇
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6p0065_X_005-mulu-3
+    span:
+    - body
+    - 57
+    - 57
+  label: 阿彌陀經
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6p0065_X_005-mulu-4
+    span:
+    - body
+    - 6162
+    - 6162
+  label: 拔一切業障根本得生淨土陀羅尼
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6p0065_X_005-mulu-5
+    span:
+    - body
+    - 6643
+    - 6643
+  label: 讚佛偈
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6p0065_X_005-mulu-6
+    span:
+    - body
+    - 6915
+    - 6915
+  label: 迴向文
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6p0065_X_005-mulu-7
+    span:
+    - body
+    - 8667
+    - 8667
+  label: 六時念佛篇
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6p0065_X_005-mulu-8
+    span:
+    - body
+    - 8672
+    - 8672
+  label: 論念佛正因
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6p0065_X_005-mulu-9
+    span:
+    - body
+    - 10859
+    - 10859
+  label: 念佛持法
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6p0065_X_005-mulu-10
+    span:
+    - body
+    - 13696
+    - 13696
+  label: 論念佛勝利
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6p0065_X_005-mulu-11
+    span:
+    - body
+    - 15584
+    - 15584
+  label: 論臨終念佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6p0065_X_005-mulu-12
+    span:
+    - body
+    - 16851
+    - 16851
+  label: 六時觀想篇
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6p0065_X_005-mulu-13
+    span:
+    - body
+    - 16856
+    - 16856
+  label: 論一心三觀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6p0065_X_005-mulu-14
+    span:
+    - body
+    - 17635
+    - 17635
+  label: 觀想白毫法
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6p0065_X_005-mulu-15
+    span:
+    - body
+    - 17907
+    - 17907
+  label: 十六觀想法
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6p0065_X_005-mulu-16
+    span:
+    - body
+    - 18716
+    - 18716
+  label: 第一日觀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6p0065_X_005-mulu-17
+    span:
+    - body
+    - 18750
+    - 18750
+  label: 第二水觀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6p0065_X_005-mulu-18
+    span:
+    - body
+    - 18774
+    - 18774
+  label: 第三地觀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6p0065_X_005-mulu-19
+    span:
+    - body
+    - 18973
+    - 18973
+  label: 第四樹想
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6p0065_X_005-mulu-20
+    span:
+    - body
+    - 19389
+    - 19389
+  label: 第五池觀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6p0065_X_005-mulu-21
+    span:
+    - body
+    - 19598
+    - 19598
+  label: 第六總觀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6p0065_X_005-mulu-22
+    span:
+    - body
+    - 19676
+    - 19676
+  label: 第七座觀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6p0065_X_005-mulu-23
+    span:
+    - body
+    - 19889
+    - 19889
+  label: 第八像觀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6p0065_X_005-mulu-24
+    span:
+    - body
+    - 20021
+    - 20021
+  label: 第九佛觀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6p0065_X_005-mulu-25
+    span:
+    - body
+    - 20295
+    - 20295
+  label: 第十觀音觀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6p0065_X_005-mulu-26
+    span:
+    - body
+    - 20503
+    - 20503
+  label: 第十一勢至觀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6p0065_X_005-mulu-27
+    span:
+    - body
+    - 20627
+    - 20627
+  label: 第十二普往生觀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6p0065_X_005-mulu-28
+    span:
+    - body
+    - 20717
+    - 20717
+  label: 第十三襍觀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6p0065_X_005-mulu-29
+    span:
+    - body
+    - 20828
+    - 20828
+  label: 第十四上品上生觀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6p0065_X_005-mulu-30
+    span:
+    - body
+    - 21622
+    - 21622
+  label: 帝網無盡觀法
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6p0065_X_005-mulu-31
+    span:
+    - body
+    - 22122
+    - 22122
+  label: 善導大師勸修淨土入觀臨睡發願文
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6p0065_X_005-mulu-32
+    span:
+    - body
+    - 22379
+    - 22379
+  label: 附情想論
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6p0065_X_005-mulu-33
+    span:
+    - body
+    - 22883
+    - 22883
+  label: 六齋日加課法
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6p0065_X_005-mulu-34
+    span:
+    - body
+    - 22978
+    - 22978
+  label: 禮三寶
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6p0065_X_005-mulu-35
+    span:
+    - body
+    - 23526
+    - 23526
+  label: 焚香三拜祝云
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6p0065_X_006-juan-start
+    span:
+    - body
+    - 0
+    - 17488
+  label: 淨土資糧全集卷之六
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6p0065_X_006-mulu-1
+    span:
+    - body
+    - 25
+    - 25
+  label: 淨土兼禪章
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6p0065_X_006-mulu-2
+    span:
+    - body
+    - 30
+    - 30
+  label: 論淨土禪宗
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6p0065_X_006-mulu-3
+    span:
+    - body
+    - 473
+    - 473
+  label: 豫行篇
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6p0065_X_006-mulu-4
+    span:
+    - body
+    - 1005
+    - 1005
+  label: 正脩篇
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6p0065_X_006-mulu-5
+    span:
+    - body
+    - 1152
+    - 1152
+  label: 論攝心念佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6p0065_X_006-mulu-6
+    span:
+    - body
+    - 1658
+    - 1658
+  label: 論數息念佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6p0065_X_006-mulu-7
+    span:
+    - body
+    - 2001
+    - 2001
+  label: 論參究念佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6p0065_X_006-mulu-8
+    span:
+    - body
+    - 2272
+    - 2272
+  label: 論實相念佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6p0065_X_006-mulu-9
+    span:
+    - body
+    - 2723
+    - 2723
+  label: 調和篇
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6p0065_X_006-mulu-10
+    span:
+    - body
+    - 4664
+    - 4664
+  label: 明宗篇上
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6p0065_X_006-mulu-11
+    span:
+    - body
+    - 6939
+    - 6939
+  label: 明宗篇下
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6p0065_X_006-mulu-12
+    span:
+    - body
+    - 13425
+    - 13425
+  label: 附禦魔法
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6p0065_X_006-mulu-13
+    span:
+    - body
+    - 15205
+    - 15205
+  label: 前集
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6p0065_X_006-mulu-14
+    span:
+    - body
+    - 15205
+    - 15205
+  label: No. 1162-I 淨土資糧全集後序
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6p0065_X_006-mulu-15
+    span:
+    - body
+    - 15518
+    - 15518
+  label: No. 1162-J 淨土資糧全集自序
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6p0065_X_006-mulu-16
+    span:
+    - body
+    - 15843
+    - 15843
+  label: No. 1162-K 淨土資糧全集䟦
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6p0065_X_006-mulu-17
+    span:
+    - body
+    - 16196
+    - 16196
+  label: No. 1162-L 直音略訓
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6p0065_X_006-mulu-18
+    span:
+    - body
+    - 16209
+    - 16209
+  label: 前集
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6p0065_X_006-mulu-19
+    span:
+    - body
+    - 16344
+    - 16344
+  label: 第一卷
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6p0065_X_006-mulu-20
+    span:
+    - body
+    - 16547
+    - 16547
+  label: 第二卷
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6p0065_X_006-mulu-21
+    span:
+    - body
+    - 16632
+    - 16632
+  label: 第三卷
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6p0065_X_006-mulu-22
+    span:
+    - body
+    - 16665
+    - 16665
+  label: 第四卷
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6p0065_X_006-mulu-23
+    span:
+    - body
+    - 17067
+    - 17067
+  label: 第五卷
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6p0065_X_006-mulu-24
+    span:
+    - body
+    - 17204
+    - 17204
+  label: 第六卷
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6p0065_X_006-mulu-25
+    span:
+    - body
+    - 17358
+    - 17358
+  label: 後集
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6p0065_X_006-mulu-26
+    span:
+    - body
+    - 17412
+    - 17412
+  label: No. 1162-M 復真居士像贊
+  type: mulu
+  level: 1
+hash: sha256:8474af8492624667b2b19a12e8aabf3a91d450f182718872c6d772e92474c30c
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
