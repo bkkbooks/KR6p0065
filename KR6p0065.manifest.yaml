@@ -24,7 +24,7 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6p0065_000.yaml, hash: 'sha256:e88892848fa3d0c22ae8b1924cd11ae3473dabf844e6bc7dab420d54ee8fd662'}
+  - {seq: 0, filename: KR6p0065_000.yaml, hash: 'sha256:3b15010af99b287adea54a3cb38b047379bf970a27a6e734e462115543312cbe'}
   - {seq: 1, filename: KR6p0065_001.yaml, hash: 'sha256:f9b113f3e5c241b0ffceed60805721b0ad3ec95fbadfaebe584d86aca2aa1c95'}
   - {seq: 2, filename: KR6p0065_002.yaml, hash: 'sha256:ed4b92c50172933e033e778449839f04e371506c213b6110591405568c58f34e'}
   - {seq: 3, filename: KR6p0065_003.yaml, hash: 'sha256:77c6cfd8cf6618b6c87e2d6b3da229fd7d79ea7b8e2a0728241341fb4163afc3'}
@@ -32,7 +32,7 @@ assets:
   - {seq: 5, filename: KR6p0065_005.yaml, hash: 'sha256:2b59b51e7c4a1661da63bdb4a5761602100422438cc718d93447a7a3024ecab8'}
   - {seq: 6, filename: KR6p0065_006.yaml, hash: 'sha256:a68b970d9f0a648496af9c8deb099e2fdfe7e56a2f2ae2b2dd38f93af8793488'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6p0065_000.markers.yaml, hash: 'sha256:f9bec9c348fbcac9278f5d08580a58854c8e122c60f5f66f8c019e7f0ae32086'}
+  - {seq: 0, role: markers, filename: assets/KR6p0065_000.markers.yaml, hash: 'sha256:fdcb39443d469490305fef3a3d0e3fc452d58094358e56ee20ef14cb2e5f4553'}
   - {seq: 1, role: markers, filename: assets/KR6p0065_001.markers.yaml, hash: 'sha256:0e2e0907ffadd55db0618af12bbb6c73992e59b7ca4432a02fe0597ca55ed6cf'}
   - {seq: 2, role: markers, filename: assets/KR6p0065_002.markers.yaml, hash: 'sha256:3d6f8e78a84c2c950a87aee30ad678f39e57b30d06d21d000e74f295b26ba5b3'}
   - {seq: 3, role: markers, filename: assets/KR6p0065_003.markers.yaml, hash: 'sha256:b4b1ba65d82a9ce520bd1f52199245735b8e35e1ea35e4cc519afa7b3919e2d0'}
@@ -44,7 +44,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0065_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 前集
@@ -54,7 +54,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0065_X_000-mulu-2
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1162-A （西方淨土圖）
@@ -64,7 +64,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0065_X_000-mulu-3
     span:
-    - front
+    - body
     - 49
     - 49
   label: No. 1162-B 附中峯大師懷淨土詩
@@ -74,7 +74,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0065_X_000-mulu-4
     span:
-    - front
+    - body
     - 264
     - 264
   label: No. 1162-C 附西齋禪師懷淨土詩
@@ -84,7 +84,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0065_X_000-mulu-5
     span:
-    - front
+    - body
     - 833
     - 833
   label: No. 1162-D 淨土資糧全集序
@@ -94,7 +94,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0065_X_000-mulu-6
     span:
-    - front
+    - body
     - 1209
     - 1209
   label: No. 1162-E 淨土資糧全集序
@@ -104,7 +104,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0065_X_000-mulu-7
     span:
-    - front
+    - body
     - 1743
     - 1743
   label: No. 1162-F 淨土資糧全集自敘
@@ -114,7 +114,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0065_X_000-mulu-8
     span:
-    - front
+    - body
     - 2853
     - 2853
   label: No. 1162-G 募刻淨土資糧全集疏
@@ -124,7 +124,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0065_X_000-mulu-9
     span:
-    - front
+    - body
     - 3553
     - 3553
   label: 淨土資糧全集目錄
@@ -134,7 +134,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0065_X_000-mulu-10
     span:
-    - front
+    - body
     - 4168
     - 4168
   label: No. 1162-H 纂輯資糧全集大意
@@ -1850,7 +1850,7 @@ table_of_contents:
   label: No. 1162-M 復真居士像贊
   type: mulu
   level: 1
-hash: sha256:74df16ad84665dd255b4bbc751dcb01351e1fb09243e0eaf05720c2b0acf47e9
+hash: sha256:d2981df3f3f4ffbfd804e785ad93bd7cc7c50d9310653e6534b8c9370c48850d
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
